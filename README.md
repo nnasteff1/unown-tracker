@@ -1,6 +1,6 @@
 # Unown Tracker 👁️
 
-A Pokémon Platinum Unown form tracker — keep track of all 28 forms (A–Z, !, ?).
+A Pokémon Platinum, HeartGold and SoulSilver Unown form tracker — keep track of all 28 forms (A–Z, !, ?).
 
 ## Requirements
 
